@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Technique Electric Engineering</title>
+<script>/* Purane link (about.html, contact.html) ko sahi page par bhejta hai. */
+var base = /\.github\.io$/.test(location.hostname) ? '/' + location.pathname.split('/')[1] + '/' : '/';
+var page = /\/([\w-]+)\.html$/.exec(location.pathname);
+if (page && page[1] !== '404') location.replace(base + '#' + page[1] + location.search);</script>
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:16px;padding:24px;box-sizing:border-box;text-align:center;font:16px/1.5 system-ui,sans-serif;color:#fff;background:#1f2a50}h1{font-size:24px;margin:0}p{margin:0}a{color:#1f2a50;background:#fff;padding:12px 24px;border-radius:10px;text-decoration:none;font-weight:600}</style></head>
+<body><h1>Page not found</h1><p>This page has moved or does not exist.</p><a id="home" href="/">Go to Home</a>
+<script>document.getElementById('home').href = base;</script></body></html>
